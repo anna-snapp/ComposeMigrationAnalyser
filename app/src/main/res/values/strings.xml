@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compose Migration Analyser</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Layout Complexity Samples</string>
+    <string name="main_subtitle">Testing ground for Compose migration analysis</string>
+
+    <!-- Trivial layouts -->
+    <string name="trivial_title">Trivial Layout</string>
+    <string name="trivial_description">Simple layout with minimal nesting</string>
+
+    <!-- Simple layouts -->
+    <string name="simple_title">Simple Layout</string>
+    <string name="simple_description">Basic form with few views</string>
+    <string name="simple_label">Name:</string>
+    <string name="simple_hint">Enter name</string>
+    <string name="simple_button">Submit</string>
+
+    <!-- Medium layouts -->
+    <string name="medium_title">Medium Complexity</string>
+    <string name="medium_description">Settings screen with sections</string>
+    <string name="medium_section_general">General Settings</string>
+    <string name="medium_section_privacy">Privacy</string>
+    <string name="medium_section_notifications">Notifications</string>
+    <string name="medium_item_theme">App Theme</string>
+    <string name="medium_item_language">Language</string>
+    <string name="medium_item_data_collection">Data Collection</string>
+    <string name="medium_item_push">Push Notifications</string>
+    <string name="medium_item_email">Email Alerts</string>
+
+    <!-- Complex layouts -->
+    <string name="complex_title">Complex Layout</string>
+    <string name="complex_description">Product detail page</string>
+    <string name="complex_product_name">Smart Device Controller</string>
+    <string name="complex_price">$129.99</string>
+    <string name="complex_rating">4.5</string>
+    <string name="complex_reviews">1,234 reviews</string>
+    <string name="complex_description_header">Description</string>
+    <string name="complex_description_text">This is a powerful smart device controller with advanced features.</string>
+    <string name="complex_features_header">Features</string>
+    <string name="complex_feature_1">WiFi enabled</string>
+    <string name="complex_feature_2">Voice control compatible</string>
+    <string name="complex_feature_3">Energy monitoring</string>
+    <string name="complex_specs_header">Specifications</string>
+    <string name="complex_add_to_cart">Add to Cart</string>
+    <string name="complex_buy_now">Buy Now</string>
+
+    <!-- Very Complex layouts -->
+    <string name="very_complex_title">Very Complex Layout</string>
+    <string name="very_complex_description">Dashboard with multiple widgets</string>
+    <string name="dashboard_welcome">Welcome back!</string>
+    <string name="dashboard_statistics">Statistics</string>
+    <string name="dashboard_active_devices">Active Devices</string>
+    <string name="dashboard_energy_usage">Energy Usage</string>
+    <string name="dashboard_recent_activity">Recent Activity</string>
+    <string name="dashboard_quick_actions">Quick Actions</string>
+</resources>
